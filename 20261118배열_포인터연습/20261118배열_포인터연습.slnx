@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="20261118배열_포인터연습/20261118배열_포인터연습.vcxproj" />
+</Solution>
